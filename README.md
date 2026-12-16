@@ -4,8 +4,7 @@ How every audience segment of the **LiveRamp Data Marketplace** was placed in on
 **topic › subtopic › concept** (17 · 225 · 1,808), with the method, parameters and measured accuracy of each step.
 
 This repository is the **method**: the notebooks that built the taxonomy and the reference tables, and a technical write-up of
-each stage. The **production system** that keeps it current every month (pipeline package and categorizer skill) lives in
-[`Skydeo-Data/marketplace-pipeline`](https://github.com/Skydeo-Data/marketplace-pipeline).
+each stage.
 
 ## In numbers
 
