@@ -35,7 +35,7 @@ subtopic pipeline (Stages 0–8)  →  concept pipeline (C0–C6)  →  referenc
 
 | Path | What |
 |---|---|
-| `notebooks/data_marketplace_claude.ipynb` | subtopic pipeline, Stages 0–8 (outputs kept) |
+| `notebooks/data_marketplace_subtopics.ipynb` | subtopic pipeline, Stages 0–8 (outputs kept) |
 | `notebooks/data_marketplace_concepts.ipynb` | concept pipeline, Stages C0–C6 (outputs kept) |
 | `notebooks/phase2_part1_build_references.ipynb` | reference build (this copy has no saved outputs; its results are in the `build` row of `p2_review`, see [docs/11](docs/11-references.md)) |
 | `docs/` | one page per stage group, below |
